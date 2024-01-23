@@ -8,7 +8,7 @@ Hanger to hold the DeWalt DCF921 or DCF923 impact drivers.  3D scanned to custom
 # Tools shown here
 
 * [DeWalt DCF923B 3/8in Cordless Impact](https://amzn.to/3u3UKDx) - Shown in the picture, the craziest 3/8 you can buy today.
-* [DeWalt DCF921B 3/8in Cordless Impact](https://amzn.to/3OafpNi) - Alternate, same as above but with a 1/2in hog ring anvil instead.
+* [DeWalt DCF921B 1/2in Cordless Impact](https://amzn.to/3OafpNi) - Alternate, same as above but with a 1/2in hog ring anvil instead.  [Just watch it go](https://youtu.be/EddtTr71fSw?t=559)!
 
 # Parts to print
 
